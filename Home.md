@@ -6,7 +6,7 @@
   - [Heterogeneous Trust]()
   - [Tragedy of the commons]()
 * [Negotiation Techniques]()
-  - [Keep it aside]()
+  - [Put aside]()
   - [The walk away]()
 * [Political Economics]()
   - [Skin-in-the-game]()

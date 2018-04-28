@@ -11,5 +11,5 @@
   - [War by other means]()
 * [Token Curated Registries](https://medium.com/@ilovebagels/token-curated-registries-1-0-61a232f8dac7)
 * [Social Architecture](https://legacy.gitbook.com/book/hintjens/social-architecture/details)
-* History
+* [History]
   - [A brief history of sapiens]()
